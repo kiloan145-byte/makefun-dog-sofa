@@ -6,14 +6,15 @@
 
 Entry for the [make.fun](https://make.fun/bounty/u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1)
 bounty "One Image: Dog Pretending It Never Touched the Sofa Cushion": one
-square picture of a golden retriever surrounded by sofa fluff acting
-completely innocent.
+square picture of a golden retriever pretending to be the sofa cushion
+itself.
 
-The cushion exploded. Nobody knows how. A golden retriever sits proudly
-upright in the middle of the wreckage, one cushion torn wide open beside
-it, white stuffing everywhere — including a clump on its head like a wig —
-staring deadpan and wide-eyed straight at the camera. It never touched
-anything. The fluff is merely... weather.
+Rebuild: the cushion exploded, so the dog solved it. A golden retriever
+has stuffed its whole body inside the torn middle cushion cover of a teal
+sofa, head poking out of the top, front paws draped primly over the front
+edge, white stuffing bursting from the ripped seams on both sides, one
+clump stuck on its nose. Chin raised, lips flat, deadpan innocent
+side-eye looking away. It never touched anything. It is furniture now.
 
 The artwork is generated with Muse Image 2, embedded in `main.py` as
 base64, and also shipped as `entry.jpg`. Running the entry writes the
